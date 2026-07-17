@@ -34,7 +34,6 @@
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var body    = document.body;
-  var ACT_NAMES = { '1': 'Замысел', '2': 'Инженерия', '3': 'Построенное' };
 
   var cam    = document.querySelector('.cam');
   var caps   = toArray(document.querySelectorAll('.cap'));
@@ -42,7 +41,6 @@
   var scroll = document.querySelector('.scroll');
   var rail   = document.querySelector('.rail__fill');
   var hint   = document.querySelector('.hint');
-  var label  = document.querySelector('.nav__act');
   var W      = window.AP_WAYPOINTS || [];
 
   if (!cam || !caps.length || !scroll || W.length < 4) return;
@@ -126,8 +124,7 @@
 
   function setAct(n) {
     if (!n || body.dataset.act === n) return;
-    body.dataset.act = n;
-    if (label) label.textContent = '0' + n + ' · ' + (ACT_NAMES[n] || '');
+    body.dataset.act = n;   // акт правит фон и цвета через CSS
   }
 
   /* --- Прогресс скролла -> кадр маршрута ---------------------------------- */

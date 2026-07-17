@@ -70,8 +70,6 @@ em{font-style:italic}
 .nav__logo--d{opacity:0}
 body[data-act="3"] .nav__logo--l{opacity:0}
 body[data-act="3"] .nav__logo--d{opacity:1}
-.nav__act{font-family:var(--disp);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;
-          color:var(--ink-soft);transition:color 1.2s ease}
 
 /* --- СЦЕНА: зафиксирована ------------------------------------------------ */
 .stage{position:fixed;inset:0;overflow:hidden;z-index:1}
@@ -276,7 +274,6 @@ body[data-act="3"] .credit__logo--paper{opacity:1}
   .works .work:nth-child(3){display:none}
   .contacts{max-width:none}
   .credit{left:0;right:0;justify-content:center;bottom:14px}
-  .nav__act{display:none}
   h2{font-size:1.3rem}
 }
 

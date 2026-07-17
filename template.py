@@ -28,7 +28,6 @@ PAGE = r"""<!DOCTYPE html>
     <img class="nav__logo nav__logo--l" src="assets/symbol-light.png" alt="AMIR PARAMOUNT">
     <img class="nav__logo nav__logo--d" src="assets/symbol-dark.png" alt="" aria-hidden="true">
   </span>
-  <span class="nav__act">01 · Замысел</span>
 </nav>
 
 <div class="stage">
