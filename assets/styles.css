@@ -116,11 +116,11 @@ body[data-act="3"] .nav__logo--d{opacity:1}
            padding-left:.9rem;text-align:left;max-width:52ch}
 
 /* --- Индикатор маршрута и подсказка -------------------------------------- */
-.rail{position:absolute;left:6vw;right:6vw;bottom:74px;height:1px;background:var(--line);z-index:3;
+.rail{position:absolute;left:6vw;right:6vw;bottom:86px;height:1px;background:var(--line);z-index:3;
       transition:background-color 1.2s ease}
 .rail__fill{display:block;height:100%;background:var(--accent);width:calc(var(--pp,0) * 100%);
             transition:background-color 1.2s ease}
-.hint{position:absolute;left:50%;bottom:104px;transform:translateX(-50%);z-index:3;
+.hint{position:absolute;left:50%;bottom:116px;transform:translateX(-50%);z-index:3;
       font-family:var(--disp);font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;
       color:var(--ink-soft);opacity:var(--hint,1);transition:opacity .5s ease}
 
@@ -239,11 +239,13 @@ body[data-act="3"] .f-slab{opacity:.22}
    Одной не обойтись — белый логотип исчезнет на светлом фоне. */
 /* Подпись живёт только на последнем экране: класс at-end вешает скрипт.
    Пока не дошли до финала — она не мешает сцене. */
-.credit{position:absolute;left:6vw;bottom:22px;z-index:3;display:flex;align-items:center;gap:.5rem;
+/* по центру: translateX(-50%) держит центровку, а всплытие идёт по Y —
+   поэтому обе части живут в одном transform */
+.credit{position:absolute;left:50%;bottom:34px;z-index:3;display:flex;align-items:center;gap:.5rem;
         text-decoration:none;opacity:0;pointer-events:none;
-        transform:translateY(6px);
+        transform:translate(-50%, 6px);
         transition:opacity .6s ease, transform .6s cubic-bezier(.22,1,.36,1)}
-body.at-end .credit{opacity:.75;pointer-events:auto;transform:none}
+body.at-end .credit{opacity:.75;pointer-events:auto;transform:translate(-50%, 0)}
 body.at-end .credit:hover,
 body.at-end .credit:focus-visible{opacity:1}
 .credit__by{font-family:var(--disp);font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;
@@ -273,7 +275,7 @@ body[data-act="3"] .credit__logo--paper{opacity:1}
   .works{grid-template-columns:1fr 1fr;gap:.6rem}
   .works .work:nth-child(3){display:none}
   .contacts{max-width:none}
-  .credit{left:0;right:0;justify-content:center;bottom:14px}
+  .credit{bottom:26px}
   h2{font-size:1.3rem}
 }
 
