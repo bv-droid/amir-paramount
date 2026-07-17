@@ -15,8 +15,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(HERE, "dist")
 ZIP  = os.path.join(HERE, "amir-paramount-site.zip")
 
-# Что уезжает на хостинг
-INCLUDE_FILES = ["index.html", ".htaccess"]
+# Что уезжает на хостинг.
+# CNAME нужен GitHub Pages, чтобы принять свой домен; если файла нет — пропускаем.
+# .htaccess работает только на Apache (ps.kz); на Pages он просто лежит без дела.
+INCLUDE_FILES = ["index.html", ".htaccess", "CNAME"]
 
 
 def used_assets():
